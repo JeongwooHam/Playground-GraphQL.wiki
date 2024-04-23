@@ -1,1 +1,1 @@
-Welcome to the Playground-GraphQL wiki!
+Welcome to the 🧞‍♂️Playground-GraphQL🧞‍♀️ wiki!
